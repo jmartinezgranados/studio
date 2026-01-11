@@ -2,7 +2,7 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Card, CardContent } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
-import { Blockquote } from 'lucide-react';
+import { Quote } from 'lucide-react';
 
 type Testimonial = {
   quote: string;
@@ -50,7 +50,7 @@ const TestimonialsSection = () => {
             return (
               <Card key={testimonial.author} className="flex flex-col justify-between">
                 <CardContent className="p-6">
-                  <Blockquote className="mb-4 h-8 w-8 text-primary" />
+                  <Quote className="mb-4 h-8 w-8 text-primary" />
                   <p className="text-lg italic text-foreground">"{testimonial.quote}"</p>
                 </CardContent>
                 <div className="flex items-center justify-between border-t bg-muted/50 px-6 py-4">
